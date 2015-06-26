@@ -14,8 +14,8 @@ Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and htt
 * VLC Media Player 2.1.3 or greater (http://www.videolan.org/vlc/)
 
 **Running: (before, must be set config.properties)**
-* [Download](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/...) alpha binaries
-* Uncompress PlaySEM_SEVideoPlayer.zip
+* [Download](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/releases) last release
+* Uncompress PlaySEM_SEVideoPlayer<version>.zip
 * `java -jar PlaySEM_SEVideoPlayer.jar`
 
 **Configuration (config.properties):**<br />
