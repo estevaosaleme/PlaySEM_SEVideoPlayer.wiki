@@ -7,6 +7,8 @@ Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and htt
 ![PlaySEM SE Video Player 1.0](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_SEVideoPlayer.png)<br />
 [Click here](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki/Screenshots) to see other screenshots.
 
+![PlaySEM Conceptual Architecture](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_conceptual_architecture.png)
+
 **Pre-requisites:**
 * Java 1.7 or greater (http://www.java.com/en/download)
 * VLC Media Player 2.1.3 or greater (http://www.videolan.org/vlc/)
