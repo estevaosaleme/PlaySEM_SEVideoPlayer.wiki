@@ -15,7 +15,7 @@ Demo video are available in: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and htt
 
 **Running: (before, must be set config.properties)**
 * [Download](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/releases) last release
-* Uncompress PlaySEM_SEVideoPlayer<version>.zip
+* Uncompress PlaySEM_SEVideoPlayer_< version >.zip
 * `java -jar PlaySEM_SEVideoPlayer.jar`
 
 **Configuration (config.properties):**<br />
