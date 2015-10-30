@@ -4,6 +4,8 @@ SE Video Player is multi-platform tool for video playback and input of sensory e
 
 Demo videos are available at: https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
 
+Related paper: http://dx.doi.org/10.1145/2820426.2820450
+
 **PlaySEM SE Video Player**
 ![PlaySEM SE Video Player 1.0](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/blob/master/docs/PlaySEM_SEVideoPlayer.png)<br />
 [Click here](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/wiki/Screenshots) to see other screenshots.
