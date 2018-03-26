@@ -1,6 +1,6 @@
 **Welcome to the PlaySEM SE Video Player wiki!**
 
-The SE Video Player is a multi-platform tool for playing back videos annotated with sensory effects metadata (MPEG-V format). Whether the video does not have an associated SEM associated or the PlaySEM SER is not available, the SE Video Player behaves like a traditional video player. Together with the SE Renderer, it is capable of simulating and rendering sensory effects.
+The SE Video Player is a multi-platform tool for playing back videos annotated with sensory effects metadata (MPEG-V format). Whether the video does not have an associated SEM or the PlaySEM SER is not available, the SE Video Player behaves like a traditional video player. Together with the SE Renderer, it is capable of simulating and rendering sensory effects.
 
 Demo videos are available at https://youtu.be/aka4jBZcoKk (Full PlaySEM) and http://youtu.be/a5QPsB2zKpk (SE Renderer with Interactive application)
 
