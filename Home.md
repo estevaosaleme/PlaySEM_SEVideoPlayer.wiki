@@ -16,7 +16,7 @@ Related paper:
 **Running: (before, must be set config.properties)**
 * [Download](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/releases) the last release
 * Uncompress the file PlaySEM_SEVideoPlayer_< version >.zip
-* `java -jar PlaySEM_SEVideoPlayer.jar`
+* Run the command `java -jar PlaySEM_SEVideoPlayer.jar` (Please, check if you need to update the name of the jar file)
 
 **Configuration (config.properties):**<br />
 `### PlaySEM SE Video Player - Settings`<br />
