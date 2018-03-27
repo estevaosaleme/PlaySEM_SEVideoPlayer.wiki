@@ -20,11 +20,11 @@ Related paper:
 
 **Configuration (config.properties):**<br />
 `### PlaySEM SE Video Player - Settings`<br />
-`# Defines VLC directory.`<br />
+`# VLC directory.`<br />
 `vlc_path=C\:\\Program Files\\VideoLAN\\VLC`<br />
 `# LINUX`<br />
 `# vlc_path=/usr/bin/vlc`<br />
-`# Setting theme for user interface (optional NimROD Look & Feel).`<br />
+`# Interface theme (optional NimROD Look & Feel).`<br />
 `theme_path=my.theme`<br />
 ***
 Visit the **PlaySEM SE Renderer** wiki page at https://github.com/estevaosaleme/PlaySEM_SERenderer/wiki<br />
