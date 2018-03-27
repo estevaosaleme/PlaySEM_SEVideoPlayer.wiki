@@ -13,7 +13,7 @@ Related paper:
 * Java 1.7 or greater (http://www.java.com/en/download)
 * VLC Media Player 2.1.3 or greater (http://www.videolan.org/vlc/)
 
-**Running: (before, must be set config.properties)**
+**Running: (Pay attention to the config.properties file)**
 * [Download](https://github.com/estevaosaleme/PlaySEM_SEVideoPlayer/releases) the last release
 * Uncompress the file PlaySEM_SEVideoPlayer_< version >.zip
 * Run the command `java -jar PlaySEM_SEVideoPlayer.jar` (Please, check if you need to update the name of the jar file)
